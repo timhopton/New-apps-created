@@ -1,0 +1,4 @@
+<resources>
+    <style name="Theme.UsdCop" parent="android:Theme.Material.Light.NoActionBar" />
+    <color name="ic_launcher_background">#1B7F4B</color>
+</resources>
